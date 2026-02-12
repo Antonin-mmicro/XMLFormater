@@ -31,7 +31,7 @@ pip install tqdm colorama
 Exécutez simplement :
 
 ```bash
-python nXLMFormater.py
+python XLMFormater.py
 ```
 
 Un menu en console s'affiche :
